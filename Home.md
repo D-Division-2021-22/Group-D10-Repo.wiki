@@ -47,7 +47,7 @@ step:1 prepare the list of design objectives
 
 ## Problem definition version 1.1:-
 Design a semiautomatic machine which dispenses the gems according to the colour, and display the number of gems. The machine should be portable and the machine should be with a battery supply.
-1.4 Identify constraints
+## 1.4 Identify constraints
 step 1: Prepare a list of design constrains
 |sl.no|constrains|
 |-----|----------|
