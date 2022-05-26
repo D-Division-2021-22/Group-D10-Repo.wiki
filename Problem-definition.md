@@ -51,7 +51,7 @@ Design a semiautomatic machine which dispenses the gems according to the colour,
 step 1: Prepare a list of design constrains
 |sl.no|constrains|
 |-----|----------|
-|1|lLenght 12 to 15 inches|
+|1|Lenght 12 to 15 inches|
 |2|Machine should be less than 1 kg|
 |3|Machine should dispense 1 gem at a time|
 |4|The cost of machine should be less than 3500|
@@ -73,7 +73,7 @@ step 1: Prepare a list design functions
 |6|It should display the number of gems dispensed|
 
 ## Problem definition version 1.3:-
-Design a semi-automatic machine which dispenses the gems one by one, machine should be portable, machine should be with battery supply
+Design a semi-automatic machine which dispenses the gems one by one and should display number of gems dispensed, machine should be portable, machine should be with battery supply
 
 
 
