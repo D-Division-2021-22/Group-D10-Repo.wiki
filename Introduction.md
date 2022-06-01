@@ -1,4 +1,4 @@
-# Welcome to the aditya wiki!
+
 
 |Sl.no|Roll no.|Name|Address|Hobbies|contact no.|Branch|photograph|
 |-----|--------|----|-------|-------|-----------|------|----------|
