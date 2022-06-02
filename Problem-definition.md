@@ -59,7 +59,7 @@ Step 1 : Prepare a list of design constrains
 
 
 ## Problem definition version 1.2:-
-Design a machine of size 12 to 15 inches in length and 8 to 10 in height which weighs around 1kg, should cost Rupees 3500 and should be ready within a  month
+Design a semiautomatic machine which dispenses the gems according to the color, and display the number of gems. The machine should be portable and the machine should be with a battery supply. It should be the size of 12 to 15 inches in length and 8 to 10 in height which weighs around 1kg, should cost Rupees 3500 and should be ready within a  month. 
 
 ## 1.5 Establish functions
 Step 1 : Prepare a list design functions
