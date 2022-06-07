@@ -1,4 +1,4 @@
-# Establishment of functions
+# Establishment of functions:
 |Teams |Functions from user perspective| Functions from designer perspective|
 |------|-------------------------------|------------------------------------|
 |1.|The gems sorting machine based on its colour| Filling of gems in the machine| 
@@ -14,13 +14,12 @@
 |11.||Machine should be portable|
 |12.||Adding Voice sensor in it so the the blind person will be helped by it|
 
-# Function tree
+
+# Function tree:
 
 
 
-
-
-# Morphological chart
+## Morphological chart:
 |sl.No.|subfunctions|Means1 |Means2|Means3|Means4|
 |------|------------|-------|------|------|------|
 |1.|Detecting product colour|![sensor 1](https://user-images.githubusercontent.com/105409942/172464781-50ed1053-7ede-4352-a995-3e24a84d7127.jpeg)Sensor 1
@@ -28,3 +27,13 @@
 |2.|Product Movement||||
 |3.|Placing product||||
 |4.|Indication after completion||||
+
+
+# Concept generation:
+
+|subfunctions|concept 1|concept 2|concept 3 |concept 4|
+|------------|---------|---------|----------|---------|
+|Detecting product colour|Color sensor 1|Color sensor 2 |Color sensor 3|
+|Product Movement|Flat belt conveyor|Circular conveyor||
+|Placing product|Robot hand|stepper motor|servo motor|
+|Indication after completion|Buzzer|LED buzzer|Electric buzzer|
