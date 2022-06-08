@@ -29,15 +29,15 @@
 
 |<img src="https://user-images.githubusercontent.com/105409946/172694699-28ab42c8-b7ba-4db3-b058-c03105173809.jpeg" height=400 width=500>|
 
-## Design 2
+## Design idea 2
 
 |<img src="https://user-images.githubusercontent.com/105409946/172697133-6d86b4f4-d3c6-494b-87b6-b474d47c984a.jpeg" height=400 width=500>|
 
 
-## Design 3
+## Design idea 3
 
 |<img src="https://user-images.githubusercontent.com/105409946/172698237-5ed9ad01-aa4f-4a6e-90ac-36e9a9459dee.jpeg" height=400 width=500>|
 
-## Design 4
+## Design idea 4
 |<img src="https://user-images.githubusercontent.com/105409946/172698518-3a3ca2f5-9211-4475-bdb9-c69308741f8d.jpeg" height=400 width=500>|
 
