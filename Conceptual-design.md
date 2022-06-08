@@ -24,11 +24,10 @@
 ## Morphological chart:
 | sl.No.| Subfunctions | Means1 | Means2 | Means3 | Means4 |
 |-------|--------------|--------|--------|--------|--------|
-|1.|Detecting product color|![sensor 1](https://user-images.githubusercontent.com/105409942/172464781-50ed1053-7ede-4352-a995-3e24a84d7127.jpeg)Sensor 1
-||![sensor3](https://user-images.githubusercontent.com/105409942/172465947-0b321904-02e6-4cd9-8eaa-9d5a181ddfff.jpeg)|
-|2.|Product Movement||||
-|3.|Placing product||||
-|4.|Indication after completion||||
+|1.|Detecting product color|![sensor 1](https://user-images.githubusercontent.com/105409942/172680265-df46a818-797d-40c2-8a2c-a93cca6cb936.jpeg) sensor 1|![sensor 2](https://user-images.githubusercontent.com/105409942/172679079-f6125c7c-086b-499e-9a8b-e51f0cf9e4cb.jpeg) sensor 2|![sensor3](https://user-images.githubusercontent.com/105409942/172680738-6985f712-c03d-4ef1-b2eb-cea1e610f6bc.jpeg)sensor 3|
+|2.|Product Movement|![flat conveyor brlt](https://user-images.githubusercontent.com/105409942/172688357-a8b59b03-bd21-4890-8b25-4f090737fff5.jpeg) Flat conveyor belt|![circular covey](https://user-images.githubusercontent.com/105409942/172681852-3910c6cf-6df9-4901-957c-890746700a16.jpeg)  circular conveyor belt|![portable conveyor](https://user-images.githubusercontent.com/105409942/172689437-bd9eba96-8339-44c0-bc16-5ba3341c465f.jpeg) Portable conveyor|
+|3.|Placing product|![robot hand](https://user-images.githubusercontent.com/105409942/172682638-e4e1c8b9-3e98-486f-baf2-f166e9d1cda9.jpeg) robot hand|![stepper motor](https://user-images.githubusercontent.com/105409942/172687045-9892fcfe-6e8c-43fe-8328-48013f974536.jpeg) stepper motor|![servo motor](https://user-images.githubusercontent.com/105409942/172687188-95478da8-9a98-49cd-915d-32d41e8da7cd.jpeg) servo motor|
+|4.|Indication after completion|![buzzer](https://user-images.githubusercontent.com/105409942/172688767-41f2ac38-2046-4a67-b9c3-38a6b924ae65.jpeg)buzzer|![led](https://user-images.githubusercontent.com/105409942/172685442-92decd50-b0a7-431b-9338-16a8672b811b.jpeg) LED buzzer|![electric bell](https://user-images.githubusercontent.com/105409942/172678310-fa3d048a-e06a-491a-bcf7-6c30de3ddcdb.jpeg) electric buzzer||
 
 
 # Concept generation:
@@ -36,6 +35,6 @@
 | Subfunctions | concept 1 | concept 2 | concept 3 | concept 4 |
 |--------------|-----------|-----------|-----------|-----------|
 | Detecting product color | Color sensor 1 | Color sensor 2 | Color sensor 3 |
-| Product Movement | Flat belt conveyor | Circular conveyor | |
+| Product Movement | Flat belt conveyor | Circular conveyor |Portable conveyor|
 | Placing product |Robot hand |Stepper motor | Servo motor |
 | Indication after completion | Buzzer | LED buzzer | Electric buzzer |
