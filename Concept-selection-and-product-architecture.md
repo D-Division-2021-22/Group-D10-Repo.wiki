@@ -16,7 +16,7 @@
 |------------------|--------|----------|----------|----------|----------|
 | Automatic | 9 | + | ++ | + | Datum |
 | Cost | 6 | - | + | - | Datum |
-| User friendly | 7 | + | + | - | Datum |
+| User friendly | 7 | + | + | + | Datum |
 | Safety | 8 | + | + | + | Datum |
 | Space | 5 | - | ++ | -| Datum |
 | Score(+) | | 24 | 49 | 17 |0|
@@ -44,14 +44,23 @@
 # Justification for the score given
 |Models | Objectives | Score allocated| Justification for the score|
 |-------|------------|----------------|----------------------------|
-|Design 1|cost|6|All the parts are affordable|
+|Design 1|cost|-6|A little costly due to standard parts|
 ||safety|8|Safer model to use then datum|
 ||automatic|9|semiautomic|
 ||userfriendly|7|easily operated|
-||space|5|it is small compared to datum|
-
-|Design 2|cost|6||
+||space|-5|it is little big|
+|Design 2|cost|6|All parts are affordable|
 ||safety|8|Safer model to use then datum|
+||automatic|18|semiautomic|
+||userfriendly|7|easily operated(sorting can be done easily)|
+||space|10|it consumes less space compared to datum|
+|Design 3|cost|-6|it costs more|
+||safety|8|can be used safely|
 ||automatic|9|semiautomic|
 ||userfriendly|7|easily operated|
-||space|5|it is small compared to datum|
+||space|-5|its length is big|
+|Design 4|cost|Datum|-|
+||safety|Datum|-|
+||automatic|Datum|-|
+||userfriendly|Datum|-|
+||space|Datum|-|
