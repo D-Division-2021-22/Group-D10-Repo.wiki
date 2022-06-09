@@ -19,8 +19,8 @@
 | User friendly | 7 | + | + | - | Datum |
 | Safety | 8 | + | + | + | Datum |
 | Space | 5 | - | ++ | -| Datum |
-| Score(+) | | 30 | 49 | 22 |0|
-| Score(-) | | 5 | 0 | 13 |0|
+| Score(+) | | 24 | 49 | 17 |0|
+| Score(-) | | -11 | 0 | -18 |0|
 | Total | 40 | 25 | 49 | 9 |0|
 
 #Concept generation
@@ -41,5 +41,17 @@
 ## Design idea 4
 |<img src="https://user-images.githubusercontent.com/105409946/172698518-3a3ca2f5-9211-4475-bdb9-c69308741f8d.jpeg" height=400 width=500>|
 
+# Justification for the score given
+|Models | Objectives | Score allocated| Justification for the score|
+|-------|------------|----------------|----------------------------|
+|Design 1|cost|6|All the parts are affordable|
+||safety|8|Safer model to use then datum|
+||automatic|9|semiautomic|
+||userfriendly|7|easily operated|
+||space|5|it is small compared to datum|
 
-
+|Design 2|cost|6||
+||safety|8|Safer model to use then datum|
+||automatic|9|semiautomic|
+||userfriendly|7|easily operated|
+||space|5|it is small compared to datum|
