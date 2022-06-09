@@ -10,7 +10,7 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |-------|-----------|---------|------------|-----------|------------|
 |1.| What must be the objective of the product? | The product must sort the gems based on its color and display the count of each color of sorted gems| Objective |||
 |2.| Should the Machine be fixed or portable? | Portable | Objective |||
-|3.| What should be the size of the size of the machine? |  3ft*3ft*5ft ||| Constraint |
+|3.| What should be the size of the size of the machine? |  2ft*2ft*2ft ||| Constraint |
 |4.| What should be the weight of the machine? | less than 1kg ||| Constraint |
 |5.| How many gems should it sort at a time? | One at a time ||| Constraint |
 |6.| Should the machine be automatic or manual? | Semi-automated | Objective|||
@@ -24,7 +24,7 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |14.| Do you want it to look attractive/ aesthetic with some lighting? | Yes, if possible within the budget | Objective |||
 |15.| How soon do you need this? | Within a month ||| Constraint |
 |16.| Do you want to add some extra functions in it? If yes, what is it? | Yes, add voice sensors in it so that the blind person can get to know which color is sorted || Function ||
-|17.| The machine should be with a battery supply or with electricity | It should be with a battery supply | Objective |||
+|17.| The machine should be with a battery supply or with electricity | It should be with a electric supply | Objective |||
 
 
 ## 1.2 Basic survey and requirements
