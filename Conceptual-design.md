@@ -28,6 +28,8 @@
 |2.|Product Movement|![flat conveyor brlt](https://user-images.githubusercontent.com/105409942/172688357-a8b59b03-bd21-4890-8b25-4f090737fff5.jpeg) Flat conveyor belt|![circular covey](https://user-images.githubusercontent.com/105409942/172681852-3910c6cf-6df9-4901-957c-890746700a16.jpeg)  circular conveyor belt|![portable conveyor](https://user-images.githubusercontent.com/105409942/172689437-bd9eba96-8339-44c0-bc16-5ba3341c465f.jpeg) Portable conveyor|
 |3.|Placing product|![robot hand](https://user-images.githubusercontent.com/105409942/172682638-e4e1c8b9-3e98-486f-baf2-f166e9d1cda9.jpeg) robot hand|![stepper motor](https://user-images.githubusercontent.com/105409942/172687045-9892fcfe-6e8c-43fe-8328-48013f974536.jpeg) stepper motor|![servo motor](https://user-images.githubusercontent.com/105409942/172687188-95478da8-9a98-49cd-915d-32d41e8da7cd.jpeg) servo motor|
 |4.|Indication after completion|![buzzer](https://user-images.githubusercontent.com/105409942/172688767-41f2ac38-2046-4a67-b9c3-38a6b924ae65.jpeg)buzzer|![led](https://user-images.githubusercontent.com/105409942/172685442-92decd50-b0a7-431b-9338-16a8672b811b.jpeg) LED buzzer|![electric bell](https://user-images.githubusercontent.com/105409942/172678310-fa3d048a-e06a-491a-bcf7-6c30de3ddcdb.jpeg) electric buzzer||
+|5.|Arduino|Arduino ![arduino uno R3](https://user-images.githubusercontent.com/105409942/172760673-1deb2dd1-ad40-4095-86b9-d954ce66ebfd.jpeg) Arduino uno|![arduino nano](https://user-images.githubusercontent.com/105409942/172761025-467ca2a5-81e8-4772-8015-d769b010257b.jpeg) Arduino nano|![Arduino pro](https://user-images.githubusercontent.com/105409942/172761534-6cd5e85d-e4be-4e1c-ad85-bb2b1feff3f0.jpeg) Arduino pro|
+
 
 
 # Concept generation:
@@ -38,3 +40,6 @@
 | Product Movement | Flat belt conveyor | Circular conveyor |Portable conveyor|
 | Placing product |Robot hand |Stepper motor | Servo motor |
 | Indication after completion | Buzzer | LED buzzer | Electric buzzer |
+|Arduino|Arduino uno|Arduino nano|Arduino pro|
+
+
