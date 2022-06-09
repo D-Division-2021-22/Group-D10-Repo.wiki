@@ -17,7 +17,7 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |7.| Should it be user friendly? | Yes | Objective |||
 |8.| What is the use of it? | It will meet the requirement of small children || Function ||
 |9.| How many colors of gem should it sort? | 4-5 colors ||| Constraint |
-|10.| How much should it cost? | Less than  ||| Constraint |
+|10.| How much should it cost? | Less than 3500rs ||| Constraint |
 |11.| Who will be helped by this design? | Small children | Objective |||
 |12.| What is the duration of working of a machine once started? |3-4 hours ||| Constraint |
 |13.| How many gems should be added in it for it to sort? | 4-5 gems ||| Constraint |
@@ -33,7 +33,7 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |1.| Weight of the machine | The machine should weigh less than 1kg |
 |2.| Number of gems to be sorted at a time | One at a time |
 |3.| Budget for the machine | Less than 3500rs |
-|4.| Size of the machine | 12-15 inches in length and 8-10 inches in width |
+|4.| Size of the machine|2ft*2ft*2ft |
 
 
 ## 1.3 Identify clients objectives
