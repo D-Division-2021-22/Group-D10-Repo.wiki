@@ -1,5 +1,6 @@
 # Functional Clustering
-![WhatsApp Image 2022-06-09 at 8 51 20 AM](https://user-images.githubusercontent.com/105409944/172757819-5ea9679a-0caf-4b61-9978-62e375f16050.jpeg)
+![Screenshot (3)](https://user-images.githubusercontent.com/105410489/173319195-b3ea4605-6542-4d14-b683-a8b4e6fe54c7.png)
+
 
 
 ## Sub systems list
