@@ -11,7 +11,7 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 |1.| What must be the objective of the product? | The product must sort the gems based on its color and display the count of each color of sorted gems| Objective |||
 |2.| Should the Machine be fixed or portable? | Portable | Objective |||
 |3.| What should be the size of the size of the machine? |  2ft*2ft*2ft ||| Constraint |
-|4.| What should be the weight of the machine? | less than 1kg ||| Constraint |
+|4.| What should be the weight of the machine? | less than 3kg ||| Constraint |
 |5.| How many gems should it sort at a time? | One at a time ||| Constraint |
 |6.| Should the machine be automatic or manual? | Semi-automated | Objective|||
 |7.| Should it be user friendly? | Yes | Objective |||
@@ -30,7 +30,7 @@ A chocolate shop needs a machine which will be able to sort the gems based on co
 ## 1.2 Basic survey and requirements
 | sl.no. | Observation from surveys | Requirements |
 |--------|--------------------------|--------------|
-|1.| Weight of the machine | The machine should weigh less than 1kg |
+|1.| Weight of the machine | The machine should weigh less than 3kg |
 |2.| Number of gems to be sorted at a time | One at a time |
 |3.| Budget for the machine | Less than 3500rs |
 |4.| Size of the machine|2ft*2ft*2ft |
@@ -42,24 +42,24 @@ step 1 : Prepare the list of design objectives
 |-------|------------|
 |1| A semiautomatic machine |
 |2| Machine should be portable |
-|3| Machine should be with a battery supply |
+|3| Machine should be with a electric supply |
 
 
 ## Problem definition version 1.1:-
-Design a semiautomatic machine which dispenses the gems according to the color, and display the number of gems. The machine should be portable and the machine should be with a battery supply.
+Design a semiautomatic machine which dispenses the gems according to the color, and display the number of gems. The machine should be portable and the machine should be with a electric supply.
 ## 1.4 Identify constraints
 Step 1 : Prepare a list of design constrains
 | sl.no | Constraints |
 |-------|-------------|
 |1| Length 12 to 15 inches |
-|2| Machine should be less than 1 kg |
+|2| Machine should be less than 3 kg |
 |3| Machine should dispense 1 gem at a time |
 |4| The cost of machine should be less than 3500rs |
 |5| Machine should be ready within a month |
 
 
 ## Problem definition version 1.2:-
-Design a semiautomatic machine which dispenses the gems according to the color, and display the number of gems. The machine should be portable and the machine should be with a battery supply. It should be the size of 12 to 15 inches in length and 8 to 10 in height which weighs around 1kg, should cost Rupees 3500 and should be ready within a  month. 
+Design a semiautomatic machine which dispenses the gems according to the color, and display the number of gems. The machine should be portable and the machine should be with a electric supply. It should be the size of 12 to 15 inches in length and 8 to 10 in height which weighs around 3kg, should cost Rupees 3500 and should be ready within a  month. 
 
 ## 1.5 Establish functions
 Step 1 : Prepare a list design functions
@@ -73,7 +73,7 @@ Step 1 : Prepare a list design functions
 |6| It should display the number of gems dispensed |
 
 ## Problem definition version 1.3:-
-Design a semi-automatic machine which dispenses the gems one by one and should display number of gems dispensed, machine should be portable, machine should be with battery supply
+Design a semi-automatic machine which dispenses the gems one by one and should display number of gems dispensed, machine should be portable, machine should be with electric supply
 
 
 
