@@ -1,5 +1,6 @@
 # Functional Clustering
-![Screenshot (3)](https://user-images.githubusercontent.com/105410489/173319195-b3ea4605-6542-4d14-b683-a8b4e6fe54c7.png)
+![Screenshot (8)](https://user-images.githubusercontent.com/105409942/173648107-c429ce7b-0129-4bd3-b379-690cc509d99e.png)
+
 
 
 
