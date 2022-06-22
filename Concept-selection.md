@@ -21,9 +21,9 @@
 | Safety | 8 | + | + | + | Datum |
 | Space | 5 | -- | + | ++| Datum |
 | Asthetics | 5 | - | - | + | Datum |
-| Score(+) | | 24 | 49 | 17 |0|
-| Score(-) | | -11 | 0 | -18 |0|
-| Total | 40 | 25 | 49 | 9 |0|
+| Score(+) | | 17 | 22 | 54 |0|
+| Score(-) | | 34 | 18 | 0 |0|
+| Total | 40 | -17 | 4 | 54 |0|
 
 #Concept generation
 
@@ -47,23 +47,27 @@
 # Justification for the score given
 |Models | Objectives | Score allocated| Justification for the score|
 |-------|------------|----------------|----------------------------|
-|Design 1|cost|-6|A little costly due to standard parts|
-||safety|8|Safer model to use then datum|
-||automatic|9|semiautomic|
-||userfriendly|7|easily operated|
-||space|-5|it is little big|
-|Design 2|cost|6|All parts are affordable|
-||safety|8|Safer model to use then datum|
-||automatic|18|semiautomic|
-||userfriendly|7|easily operated(sorting can be done easily)|
-||space|10|it consumes less space compared to datum|
-|Design 3|cost|-6|it costs more|
-||safety|8|can be used safely|
-||automatic|9|semiautomic|
-||userfriendly|7|easily operated|
-||space|-5|its length is big|
-|Design 4|cost|Datum|-|
-||safety|Datum|-|
-||automatic|Datum|-|
-||userfriendly|Datum|-|
-||space|Datum|-|
+|Design 1|automatic|9||
+||cost|-12||
+||user friendly|-7||
+||safety|8||
+||space|-10||
+||Asthetics|-5||
+|Design 2|automatic|9||
+||cost|-2||
+||user friendly|-7||
+||safety|8||
+||space|-5||
+||Asthetics|-5||
+|Design 3|automatic|18||
+||cost|6||
+||user friendly|7||
+||safety|8||
+||space|10||
+||Asthetics|5||
+|Design 4|automatic|0||
+||cost|0||
+||user friendly|0||
+||safety|0||
+||space|0||
+||Asthetics|0||
