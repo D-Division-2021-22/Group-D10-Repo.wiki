@@ -49,8 +49,8 @@
 
 
 # Justification for the score given
-|Models | Objectives | Score allocated| Justification for the score|
-|-------|------------|----------------|----------------------------|
+|Models | Objectives | Score allocated|
+|-------|------------|----------------|
 |Design 1|automatic|9|
 ||cost|-12|
 ||user friendly|-7|
