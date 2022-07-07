@@ -28,6 +28,10 @@
 #Concept generation
 
 ## Design idea 1
+|![design1 (2)](https://user-images.githubusercontent.com/105409942/177833095-566a05e0-b7bb-44be-937e-14cea3ddf799.jpeg)|
+
+
+
 
 ## Design idea 2
 
@@ -47,27 +51,27 @@
 # Justification for the score given
 |Models | Objectives | Score allocated| Justification for the score|
 |-------|------------|----------------|----------------------------|
-|Design 1|automatic|9||
-||cost|-12||
-||user friendly|-7||
-||safety|8||
-||space|-10||
-||Asthetics|-5||
-|Design 2|automatic|9||
-||cost|-2||
-||user friendly|-7||
-||safety|8||
-||space|-5||
-||Asthetics|-5||
-|Design 3|automatic|18||
-||cost|6||
-||user friendly|7||
-||safety|8||
-||space|10||
-||Asthetics|5||
-|Design 4|automatic|0||
-||cost|0||
-||user friendly|0||
-||safety|0||
-||space|0||
-||Asthetics|0||
+|Design 1|automatic|9|
+||cost|-12|
+||user friendly|-7|
+||safety|8|
+||space|-10|
+||Asthetics|-5|
+|Design 2|automatic|9|
+||cost|-2|
+||user friendly|-7|
+||safety|8|
+||space|5|
+||Asthetics|-5|
+|Design 3|automatic|18|
+||cost|6|
+||user friendly|7|
+||safety|8|
+||space|10|
+||Asthetics|5|
+|Design 4|automatic|0|
+||cost|0|
+||user friendly|0|
+||safety|0|
+||space|0|
+||Asthetics|0|
