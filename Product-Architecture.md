@@ -24,6 +24,7 @@
 | Data Interaction | No | Yes |
 | Special Interaction | No | No |
 
+
 | Indication | Storing | Sorting |
 |------------|---------|---------|
 | Material Interaction | No | No |
