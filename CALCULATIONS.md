@@ -60,4 +60,3 @@ for 12v
 ###    2.55 ~ 3A
 
 
-We require 9V Adapter
