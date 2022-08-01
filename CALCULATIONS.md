@@ -41,3 +41,12 @@
 ### T = F x R x factor of safety
 ###  =0.0499 x 16 x 1.5
 ### T = 1.1976 Ncm
+
+
+## ADAPTER CALCULATIONS
+|Component|voltage|current|
+|---------|-------|-------|
+|servo|4.8-6V|2.7mA(ideal)|
+|stepper|12-24V|1.7A|
+|arduino nano|5V|40mA|
+|IR sensor|2.7-5.5V||
