@@ -49,13 +49,13 @@
 |servo|4.8-6V|600mA|
 |stepper|12-24V|1.7A|
 |arduino nano|5V|40mA|
-|IR sensor|2.7-5.5V|20mA|
+| sensor|2.7-5.5V|20mA|
 
-for 5V
+ 5V components (servo, arduino ,sensor)
 ###   (20+40+600) x 10^-3 x (1.5)
 ###    0.99 ~ 1A
 
-for 12v
+for 12v(stepper)
 ###   1.7 x 1.5
 ###    2.55 ~ 3A
 
